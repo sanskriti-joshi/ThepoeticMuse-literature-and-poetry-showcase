@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<poetryCollection>
+
+    <poem id="1">
+        <title>Daffodils</title>
+        <author>William Wordsworth</author>
+        <category>Nature Poetry</category>
+        <description>A poem about the beauty of nature and golden daffodils.</description>
+    </poem>
+
+    <poem id="2">
+        <title>The Road Not Taken</title>
+        <author>Robert Frost</author>
+        <category>Inspirational Poetry</category>
+        <description>A poem about choices and decisions in life.</description>
+    </poem>
+
+    <poem id="3">
+        <title>Sonnet 18</title>
+        <author>William Shakespeare</author>
+        <category>Love Poetry</category>
+        <description>A poem comparing love to the beauty of summer.</description>
+    </poem>
+
+    <poem id="4">
+        <title>Hope is the Thing with Feathers</title>
+        <author>Emily Dickinson</author>
+        <category>Inspirational Poetry</category>
+        <description>A poem describing hope as a bird that lives in the soul.</description>
+    </poem>
+
+    <poem id="5">
+        <title>Fire and Ice</title>
+        <author>Robert Frost</author>
+        <category>Sad Poetry</category>
+        <description>A poem exploring destruction through fire and ice.</description>
+    </poem>
+
+    <poem id="6">
+        <title>Because I Could Not Stop for Death</title>
+        <author>Emily Dickinson</author>
+        <category>Nature and Life</category>
+        <description>A poem exploring death and eternity.</description>
+    </poem>
+
+    <poem id="7">
+        <title>Sonnet 130</title>
+        <author>William Shakespeare</author>
+        <category>Love Poetry</category>
+        <description>A poem expressing realistic and genuine love.</description>
+    </poem>
+
+    <poem id="8">
+        <title>I'm Nobody! Who Are You?</title>
+        <author>Emily Dickinson</author>
+        <category>Inspirational Poetry</category>
+        <description>A poem about identity and individuality.</description>
+    </poem>
+
+</poetryCollection>

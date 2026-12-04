@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poems | The Poetic Muse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="poems.css">
+</head>
+
+<body>
+
+<header>
+    <h1>The Poetic Muse</h1>
+    <p>A Little World of Poetry and Literature</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="authors.html">Authors</a>
+    <a href="poems.html">Poems</a>
+    <a href="submit.html">Submit</a>
+    <a href="about.html">About</a>
+</nav>
+
+<main class="poems-container">
+
+    <h1>Our Poetry Collection</h1>
+    <p class="poems-intro">
+        Explore beautiful poems by some of the greatest poets.
+        Discover the magic of words and imagination.
+    </p>
+    <div class="poem-search">
+    <input type="text" id="searchPoem"
+           placeholder="Search poems or authors...">
+    <button onclick="searchPoems()">Search</button>
+</div>
+
+<p id="searchMessage"></p>
+
+    <div class="poem-grid">
+
+        <!-- 1. Daffodils -->
+
+        <article class="poem-card">
+            <h2>Daffodils</h2>
+            <p class="author">By William Wordsworth</p>
+
+            <p class="preview">
+                I wandered lonely as a cloud
+                That floats on high o'er vales and hills.
+            </p>
+
+            <details>
+                <summary>Read More</summary>
+
+                <div class="full-poem">
+                    <p>
+                    I wandered lonely as a cloud<br>
+                    That floats on high o'er vales and hills,<br>
+                    When all at once I saw a crowd,<br>
+                    A host, of golden daffodils;<br>
+                    Beside the lake, beneath the trees,<br>
+                    Fluttering and dancing in the breeze.
+                    </p>
+
+                    <p>
+                    Continuous as the stars that shine<br>
+                    And twinkle on the milky way,<br>
+                    They stretched in never-ending line<br>
+                    Along the margin of a bay:<br>
+                    Ten thousand saw I at a glance,<br>
+                    Tossing their heads in sprightly dance.
+                    </p>
+
+                    <p>
+                    The waves beside them danced; but they<br>
+                    Out-did the sparkling waves in glee:<br>
+                    A poet could not but be gay,<br>
+                    In such a jocund company:<br>
+                    I gazed—and gazed—but little thought<br>
+                    What wealth the show to me had brought:
+                    </p>
+
+                    <p>
+                    For oft, when on my couch I lie<br>
+                    In vacant or in pensive mood,<br>
+                    They flash upon that inward eye<br>
+                    Which is the bliss of solitude;<br>
+                    And then my heart with pleasure fills,<br>
+                    And dances with the daffodils.
+                    </p>
+                </div>
+            </details>
+            <button class="save-poem">♡ Save for Later</button>
+        </article>
+
+
+        <!-- 2. The Road Not Taken - Add poem yourself -->
+
+        <article class="poem-card">
+            <h2>The Road Not Taken</h2>
+            <p class="author">By Robert Frost</p>
+
+            <p class="preview">
+                Two roads diverged in a yellow wood...
+            </p>
+
+            <details>
+                <summary>Read More</summary>
+                <div class="full-poem">
+                    <p>
+                        Two roads diverged in a yellow wood,<br>
+                        And sorry I could not travel both<br>
+                        And be one traveler, long I stood<br>
+                        And looked down one as far as I could<br>
+                        To where it bent in the undergrowth;<br>
+                        <br>
+                        Then took the other, as just as fair,<br>
+                        And having perhaps the better claim,<br>
+                        Because it was grassy and wanted wear;<br>
+                        Though as for that the passing there<br>
+                        Had worn them really about the same,<br>
+                        <br>
+                        And both that morning equally lay<br>
+                        In leaves no step had trodden black.<br>
+                        Oh, I kept the first for another day!<br>
+                        Yet knowing how way leads on to way,<br>
+                        I doubted if I should ever come back.<br>
+                        <br>
+                        I shall be telling this with a sigh<br>
+                        Somewhere ages and ages hence:<br>
+                        Two roads diverged in a wood, and <br>
+                        I took the one less traveled by,<br>
+                        And that has made all the difference.<br>
+
+                    </p>
+                </div>
+            </details>
+            <button class="save-poem">♡ Save for Later</button>
+        </article>
+
+
+        <!-- 3. Sonnet 18 -->
+
+        <article class="poem-card">
+            <h2>Sonnet 18</h2>
+            <p class="author">By William Shakespeare</p>
+
+            <p class="preview">
+                Shall I compare thee to a summer's day?
+                Thou art more lovely and more temperate.
+            </p>
+
+            <details>
+                <summary>Read More</summary>
+
+                <div class="full-poem">
+                    <p>
+                    Shall I compare thee to a summer's day?<br>
+                    Thou art more lovely and more temperate:<br>
+                    Rough winds do shake the darling buds of May,<br>
+                    And summer's lease hath all too short a date;<br>
+                    Sometime too hot the eye of heaven shines,<br>
+                    And often is his gold complexion dimm'd;<br>
+                    And every fair from fair sometime declines,<br>
+                    By chance or nature's changing course untrimm'd;<br>
+                    But thy eternal summer shall not fade,<br>
+                    Nor lose possession of that fair thou ow'st;<br>
+                    Nor shall death brag thou wander'st in his shade,<br>
+                    When in eternal lines to time thou grow'st:<br>
+                    So long as men can breathe or eyes can see,<br>
+                    So long lives this, and this gives life to thee.
+                    </p>
+                </div>
+            </details>
+            <button class="save-poem">♡ Save for Later</button>
+        </article>
+
+
+        <!-- 4. Hope is the Thing with Feathers -->
+
+        <article class="poem-card">
+            <h2>Hope is the Thing with Feathers</h2>
+            <p class="author">By Emily Dickinson</p>
+
+            <p class="preview">
+                Hope is the thing with feathers
+                That perches in the soul.
+            </p>
+
+            <details>
+                <summary>Read More</summary>
+
+                <div class="full-poem">
+                    <p>
+                    "Hope" is the thing with feathers -<br>
+                    That perches in the soul -<br>
+                    And sings the tune without the words -<br>
+                    And never stops - at all -
+                    </p>
+
+                    <p>
+                    And sweetest - in the Gale - is heard -<br>
+                    And sore must be the storm -<br>
+                    That could abash the little Bird<br>
+                    That kept so many warm -
+                    </p>
+
+                    <p>
+                    I've heard it in the chillest land -<br>
+                    And on the strangest Sea -<br>
+                    Yet - never - in Extremity,<br>
+                    It asked a crumb - of me.
+                    </p>
+                </div>
+            </details>
+            <button class="save-poem">♡ Save for Later</button>
+        </article>
+
+
+        <!-- 5. Fire and Ice - Add poem yourself -->
+
+        <article class="poem-card">
+            <h2>Fire and Ice</h2>
+            <p class="author">By Robert Frost</p>
+
+            <p class="preview">
+                Some say the world will end in fire,
+                Some say in ice...
+            </p>
+
+            <details>
+                <summary>Read More</summary>
+                <div class="full-poem">
+                    <p>
+                        Some say the world will end in fire,<br>
+                        Some say in ice.<br>
+                        From what I've tasted of desire<br>
+                        I hold with those who favor fire.<br>
+                        But if it had to perish twice,<br>
+                        I think I know enough of hate<br>
+                        To say that for destruction ice<br>
+                        Is also great<br>
+                        And would suffice.<br>
+                    </p>
+                </div>
+            </details>
+            <button class="save-poem">♡ Save for Later</button>
+        </article>
+
+
+        <!-- 6. Sonnet 130 -->
+
+        <article class="poem-card">
+            <h2>Sonnet 130</h2>
+            <p class="author">By William Shakespeare</p>
+
+            <p class="preview">
+                My mistress' eyes are nothing like the sun;
+                Coral is far more red than her lips' red.
+            </p>
+
+            <details>
+                <summary>Read More</summary>
+
+                <div class="full-poem">
+                    <p>
+                    My mistress' eyes are nothing like the sun;<br>
+                    Coral is far more red than her lips' red;<br>
+                    If snow be white, why then her breasts are dun;<br>
+                    If hairs be wires, black wires grow on her head.<br>
+                    I have seen roses damasked, red and white,<br>
+                    But no such roses see I in her cheeks;<br>
+                    And in some perfumes is there more delight<br>
+                    Than in the breath that from my mistress reeks.<br>
+                    I love to hear her speak, yet well I know<br>
+                    That music hath a far more pleasing sound;<br>
+                    I grant I never saw a goddess go;<br>
+                    My mistress, when she walks, treads on the ground:<br>
+                    And yet, by heaven, I think my love as rare<br>
+                    As any she belied with false compare.
+                    </p>
+                </div>
+            </details>
+            <button class="save-poem">♡ Save for Later</button>
+        </article>
+
+
+        <!-- 7. Because I Could Not Stop for Death -->
+
+        <article class="poem-card">
+            <h2>Because I Could Not Stop for Death</h2>
+            <p class="author">By Emily Dickinson</p>
+
+            <p class="preview">
+                Because I could not stop for Death –
+                He kindly stopped for me.
+            </p>
+
+            <details>
+                <summary>Read More</summary>
+
+                <div class="full-poem">
+                    <p>
+                    Because I could not stop for Death -<br>
+                    He kindly stopped for me -<br>
+                    The Carriage held but just Ourselves -<br>
+                    And Immortality.
+                    </p>
+
+                    <p>
+                    We slowly drove - He knew no haste<br>
+                    And I had put away<br>
+                    My labor and my leisure too,<br>
+                    For His Civility -
+                    </p>
+
+                    <p>
+                    We passed the School, where Children strove<br>
+                    At Recess - in the Ring -<br>
+                    We passed the Fields of Gazing Grain -<br>
+                    We passed the Setting Sun -
+                    </p>
+
+                    <p>
+                    Or rather - He passed Us -<br>
+                    The Dews drew quivering and Chill -<br>
+                    For only Gossamer, my Gown -<br>
+                    My Tippet - only Tulle -
+                    </p>
+
+                    <p>
+                    We paused before a House that seemed<br>
+                    A Swelling of the Ground -<br>
+                    The Roof was scarcely visible -<br>
+                    The Cornice - in the Ground -
+                    </p>
+
+                    <p>
+                    Since then - 'tis Centuries - and yet<br>
+                    Feels shorter than the Day<br>
+                    I first surmised the Horses' Heads<br>
+                    Were toward Eternity -
+                    </p>
+                </div>
+            </details>
+            <button class="save-poem">♡ Save for Later</button>
+        </article>
+
+
+        <!-- 8. I'm Nobody! Who Are You? -->
+
+        <article class="poem-card">
+            <h2>I'm Nobody! Who Are You?</h2>
+            <p class="author">By Emily Dickinson</p>
+
+            <p class="preview">
+                I'm Nobody! Who are you?
+                Are you - Nobody - too?
+            </p>
+
+            <details>
+                <summary>Read More</summary>
+
+                <div class="full-poem">
+                    <p>
+                    I'm Nobody! Who are you?<br>
+                    Are you - Nobody - too?<br>
+                    Then there's a pair of us!<br>
+                    Don't tell! they'd advertise - you know!
+                    </p>
+
+                    <p>
+                    How dreary - to be - Somebody!<br>
+                    How public - like a Frog -<br>
+                    To tell one's name - the livelong June -<br>
+                    To an admiring Bog!
+                    </p>
+                </div>
+            </details>
+            <button class="save-poem">♡ Save for Later</button>
+        </article>
+
+    </div>
+    <section class="reading-list">
+        <h2>My Reading List</h2>
+        <div id="savedPoems"></div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 The Poetic Muse | All Rights Reserved</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+

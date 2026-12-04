@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Poetry | The Poetic Muse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="submit.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>The Poetic Muse</h1>
+        <p>Where every word tells a story.</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="authors.html">Authors</a>
+            <a href="poems.html">Poems</a>
+            <a href="submit.html">Submit</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="submit-intro">
+            <h2>Share Your Poetry</h2>
+            <p>
+                Everyone has a story to tell.
+                Share your thoughts and creativity with us.
+            </p>
+        </section>
+
+        <!-- Submission Form -->
+        <section class="form-container">
+
+            <form id="poemForm">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="title">Poem Title</label>
+                <input type="text" id="title" placeholder="Enter poem title" required>
+
+                <label for="author">Poet Name</label>
+                <input type="text" id="author" placeholder="Enter poet name" required>
+
+                <label for="category">Poetry Category</label>
+                <select id="category">
+                    <option value="">Select a category</option>
+                    <option>Love Poetry</option>
+                    <option>Nature Poetry</option>
+                    <option>Inspirational Poetry</option>
+                    <option>Sad Poetry</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="poem">Your Poem</label>
+                <textarea id="poem" rows="7"
+                    placeholder="Write your poem here..."></textarea>
+
+                <button type="submit">Submit Poem</button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+                <section class="community-section">
+                    <h2>Community Poems</h2>
+                    <p>Discover poems shared by fellow poetry lovers.</p>
+
+                    <div id="communityPoems" class="community-poems">
+                        <!-- Submitted poems will appear here -->
+                    </div>
+                </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Poetic Muse | Literature and Poetry Showcase</p>
+        <p>Where words come alive.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
